@@ -44,8 +44,8 @@ const HeroBranding = () => {
             {/* Main Card Image */}
             <div className="relative z-10 w-[240px] sm:w-[320px] mx-auto transition-transform duration-500 group-hover:scale-105">
               <img 
-                src="https://i.imgur.com/OhSNHQm.png" 
-                alt="MCDO $100 Gift Card" 
+                src="https://i.imgur.com/9hNFClv.jpeg" 
+                alt="Best Buy $750 Gift Card" 
                 className="w-full h-auto"
               />
               
@@ -62,7 +62,7 @@ const HeroBranding = () => {
         <div className="relative">
             <h1 className="text-[18px] md:text-[27px] font-extrabold leading-tight tracking-tight flex items-center justify-center gap-x-2 flex-wrap font-poppins">
             <span className="text-[#502314]">Unlock</span>
-            <span className="text-[#da020d]">Domino's Rewards</span>
+            <span className="text-[#da020d]">Best Buy Rewards</span>
             <div className="flex items-center -ml-1">
               <Gift className="w-4.5 h-4.5 text-[#da020d] fill-transparent" />
             </div>
@@ -73,7 +73,7 @@ const HeroBranding = () => {
         <div className="flex items-center justify-center gap-2 w-full text-center">
           <Sparkles className="w-3.5 h-3.5 text-[#da020d] shrink-0 animate-sparkle" />
           <p className="text-[13px] sm:text-sm md:text-[15px] text-[#502314]/90 font-medium leading-relaxed whitespace-nowrap font-poppins">
-            Here&apos;s how to claim your <span className="text-[#da020d] font-bold">$100 gift card</span>
+            Here&apos;s how to claim your <span className="text-[#da020d] font-bold">$750 gift card</span>
           </p>
           <Sparkles className="w-3.5 h-3.5 text-[#da020d] shrink-0 animate-sparkle" />
         </div>
